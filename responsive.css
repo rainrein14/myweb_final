@@ -1,0 +1,256 @@
+/* ========= TABLET & MOBILE ========= */
+@media (max-width: 992px) {
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background: rgba(0, 23, 62, 0.95);
+    flex-wrap: nowrap; /* prevent wrapping */
+  }
+
+  /* Logo (left side) */
+  .logo {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: white;
+    font-weight: bold;
+  }
+
+  .logo img {
+    width: 25px;
+    height: auto;
+    margin-right: 6px;
+  }
+
+  /* Navigation stays horizontal and centered */
+  nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+  }
+
+  nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    transition: 0.3s;
+  }
+
+  nav ul li a:hover {
+    color: #00aaff;
+  }
+
+  /* Contact Me button visible on right */
+  .contact-btn {
+    background-color: #00aaff;
+    color: white;
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .contact-btn img {
+    width: 20px;
+    height: 20px;
+    margin-right: -50px;
+    vertical-align: middle;
+  }
+
+  /* Remove burger menu completely */
+  .menu-toggle {
+    display: none;
+  }
+
+  /* HERO section */
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 120px 20px 50px;
+  }
+
+  .hero-image img {
+    width: 80%;
+    margin-top: 20px;
+  }
+
+  /* ABOUT section */
+  .about {
+    padding: 100px 20px;
+    text-align: center;
+  }
+
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .about-image img {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .about-text {
+    text-align: center;
+    max-width: 100%;
+    line-height: 1.6;
+  }
+
+  /* Gallery section */
+  .gallery-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery-item1 img,
+  .gallery-item2 img,
+  .gallery-item3 img {
+    width: 85%;
+  }
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-logo,
+  .footer-icons,
+  .footer-copy {
+    margin: 10px 0;
+  }
+}
+
+/* ========= SMALL MOBILE ========= */
+@media (max-width: 600px) {
+  header {
+    display: flex;
+    flex-direction: column; /* logo sa taas, nav at contact sa baba */
+    align-items: center;
+    padding: 8px 10px;
+    background: rgba(0, 23, 62, 0.95);
+  }
+
+  /* ===== LOGO ===== */
+  .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 6px; /* space between logo and nav */
+    white-space: nowrap;
+  }
+
+  .logo img {
+    width: 22px;
+    height: auto;
+    margin-right: 5px;
+  }
+
+  /* ===== NAVIGATION ===== */
+  nav {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-grow: 1;
+    width: 100%;
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    font-size: 9px;
+  margin-left: -10px;
+    white-space: nowrap;
+  }
+
+  nav ul li {
+    margin: 1px 0;
+  }
+
+  nav ul li a {
+    font-size: 9px;
+    color: white;
+    padding: 1px 0;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+
+  nav ul li a:hover {
+    color: #00aaff;
+  }
+
+  /* ===== CONTACT BUTTON ===== */
+  .contact-btn {
+    background-color: #00aaff;
+    color: white;
+    font-size: 10px;
+    padding: 4px 7px;
+    border-radius: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    margin-top: 5px; /* ibaba ng gallery at reviews */
+  }
+
+  .contact-btn img {
+    width: 15px;
+    height: 15px;
+    vertical-align: middle;
+    margin-right: 3px;
+  }
+
+  /* ===== ABOUT SECTION ===== */
+  .about {
+    padding: 70px 15px;
+    text-align: center;
+  }
+
+  .about h1 {
+    font-size: 50px;
+    padding: 20px;
+  }
+
+  .about-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-image img {
+    width: 85%;
+    margin-bottom: 15px;
+  }
+
+  .about-text {
+    font-size: 13px;
+    line-height: 1.6;
+    max-width: 90%;
+  }
+}
+
+
+
